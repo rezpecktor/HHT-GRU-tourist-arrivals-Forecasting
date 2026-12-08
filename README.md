@@ -1,4 +1,4 @@
-# Peramalan Kedatangan Wisatawan Menggunakan GRU dan EMD
+# Peramalan Kedatangan Wisatawan Menggunakan GRU & EMD
 
 Penelitian peramalan jumlah kedatangan wisatawan bulanan menggunakan _Gated Recurrent Unit_ (GRU) dengan pendekatan dekomposisi sinyal _Empirical Mode Decomposition_ (EMD) dan Google Trends sebagai variabel pendukung.
 
